@@ -1,6 +1,7 @@
 # Changelog
 
 ## Unreleased
+- **FIX:** Fixed `sumy_eval` not matching the first sentence of a reference summary saved with a UTF-8 byte order mark, as Notepad saves it.
 
 ## 0.15.2 (2026-12-22)
 - **FIX:** Fixed `KLSummarizer` ignoring the given `stemmer`.
